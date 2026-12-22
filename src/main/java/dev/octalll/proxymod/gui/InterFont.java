@@ -23,7 +23,7 @@ final class InterFont implements Font.Provider {
     public GlyphSource glyphs(FontDescription font) {
         // Text is only sharp when the font is rasterized at the same scale as the GUI.
         int scale = Mth.clamp(Minecraft.getInstance().getWindow().getGuiScale(), MIN_SCALE, MAX_SCALE);
-        Identifier inter = Identifier.fromNamespaceAndPath("proxymod", "inter_display_bold_" + scale);
+        Identifier inter = Identifier.fromNamespaceAndPath("net", "inter_display_bold_" + scale);
 
         return vanilla.glyphs(new FontDescription.Resource(inter));
     }

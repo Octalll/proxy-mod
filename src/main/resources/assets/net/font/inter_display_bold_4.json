@@ -2,9 +2,9 @@
   "providers": [
     {
       "type": "ttf",
-      "file": "proxymod:inter_display_bold.ttf",
+      "file": "net:inter_display_bold.ttf",
       "size": 9,
-      "oversample": 2
+      "oversample": 4
     }
   ]
 }

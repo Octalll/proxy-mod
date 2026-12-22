@@ -6,7 +6,7 @@ import net.minecraft.resources.Identifier;
 
 final class RoundedBox {
 
-    private static final Identifier SPRITE = Identifier.fromNamespaceAndPath("proxymod", "rounded");
+    private static final Identifier SPRITE = Identifier.fromNamespaceAndPath("net", "rounded");
 
     private RoundedBox() {
     }

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "id": "proxymod",
+  "id": "net",
   "version": "${version}",
   "name": "Proxy Mod",
   "environment": "client",
   "mixins": [
-    "proxymod.mixins.json"
+    "net.mixins.json"
   ],
   "depends": {
     "fabricloader": ">=0.20.1",
