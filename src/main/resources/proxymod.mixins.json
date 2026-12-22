@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "dev.octalll.proxymod.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "FontAccessor",
+    "JoinMultiplayerScreenMixin",
+    "OutgoingConnectionMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
