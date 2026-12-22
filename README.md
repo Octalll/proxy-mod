@@ -19,3 +19,15 @@ Join servers through a SOCKS4 or SOCKS5 proxy.
 1) Open Multiplayer and click **Proxy** at the top right
 2) Pick SOCKS4 or SOCKS5 and enter the proxy as `ip:port`
 3) Add a login if your proxy needs one, then press **Apply**
+
+---
+
+### Previews
+
+
+<img width="1031" height="514" alt="image" src="https://github.com/user-attachments/assets/84f634a6-442a-47eb-90d0-d1e0c5608917" />
+
+
+<img width="1033" height="482" alt="image" src="https://github.com/user-attachments/assets/0612dd6a-b6c5-4f33-9c2e-49d4b4f1039f" />
+
+
